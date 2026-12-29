@@ -2,7 +2,11 @@
 
 Use Node.js 22 and npm. Run `npm ci` and `npm run dev` for local development.
 
-## Cloudflare Pages
+## Cloudflare Workers
+
+The connected Worker is named `canvion`. Use `npm run build` as the build command and `npx wrangler deploy` as the deploy command from the repository root. Keep `wrangler.jsonc` in Git so Wrangler serves the static export in `out` directly. Run `npx wrangler deploy --dry-run` after building to validate without publishing.
+
+## Alternative deployment with Cloudflare Pages
 
 Connect this folder as the project root. Use `npm run build` and set the build output directory to `out`. The site is fully static.
 
