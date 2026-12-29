@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Home",
+    "bio": "Meet Jee Won",
+    "contact": "Get in touch",
+    "language": "Switch to Korean"
+  },
+  "home": {
+    "title": "Canvion Ltd | A little more fun in every day",
+    "first": "A little more",
+    "second": "fun in ",
+    "accent": "every day.",
+    "description": "We’re Canvion, a UK company creating apps, online content and merchandise to brighten your day.",
+    "explore": "Explore what we do",
+    "work": "What we do",
+    "apps": {
+      "name": "Apps",
+      "text": "Playful tools to make daily routines easier and more enjoyable."
+    },
+    "content": {
+      "name": "Online content",
+      "text": "Stories, tips and fresh ideas inspired by fashion, culture and family life."
+    },
+    "shop": {
+      "name": "Merchandise",
+      "text": "A collection of everyday favourites, coming soon to our Amazon storefront."
+    }
+  },
+  "bio": {
+    "title": "Meet Jee Won Lee | Canvion Ltd",
+    "name": "Jee Won Lee",
+    "role": "Director of Canvion Ltd",
+    "alt": "Jee Won Lee, director of Canvion Ltd",
+    "description": "Jee Won is a Korean mum living in the UK. She loves fashion and a good K-drama, especially when the wardrobe is as memorable as the story.",
+    "background": "With a background in merchandising, Jee Won brings an eye for colour, style and everyday practicality to Canvion. She wants the apps, stories and products we make to bring a little joy to even the busiest days."
+  }
+}

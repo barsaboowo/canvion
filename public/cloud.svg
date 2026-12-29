@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" fill="#17234a">
+<defs>
+ <path id="shine" d="M0-28Q4-4 22 0Q4 4 0 28Q-4 4-22 0Q-4-4 0-28" fill="white"/>
+ <path id="star" d="M-8-32Q0-47 8-32L16-16 34-13Q50-10 38 2L25 15 28 34Q30 48 16 41L0 33-17 41Q-31 48-28 33L-25 15-39 1Q-50-11-34-13L-16-16Z" fill="#ffda49" stroke="#17234a" stroke-width="4"/>
+ <path id="puff" d="M167 337C55 337 48 181 159 172C183 56 350 54 379 170C486 145 528 314 405 337Z"/>
+</defs>
+<g fill="none" stroke-width="42">
+<path stroke="#ff819a" d="M290 151 Q632 151 632 510"/>
+<path stroke="#ffb668" d="M290 191 Q592 191 592 510"/>
+<path stroke="#ffe568" d="M290 231 Q552 231 552 510"/>
+<path stroke="#74ddbb" d="M290 271 Q512 271 512 510"/>
+<path stroke="#7291ff" d="M290 311 Q472 311 472 510"/>
+<path stroke="#ba98ff" d="M290 351 Q432 351 432 510"/>
+</g>
+<use href="#shine" x="90" y="131"/><use href="#shine" x="401" y="62"/>
+<use href="#shine" x="309" y="419"/><use href="#shine" transform="translate(562 197) scale(.63)"/>
+<circle cx="153" cy="65" r="6" fill="white"/><circle cx="65" cy="367" r="6" fill="white"/>
+<g transform="rotate(-9 270 230)">
+<use href="#puff" y="8" fill="#a6caff" stroke="#17234a" stroke-width="5"/>
+<use href="#puff" fill="white" stroke="#17234a" stroke-width="5"/>
+<ellipse cx="184" cy="256" rx="26" ry="14" fill="#ffa9bc"/>
+<ellipse cx="361" cy="256" rx="26" ry="14" fill="#ffa9bc"/>
+<ellipse cx="211" cy="224" rx="11" ry="18"/><ellipse cx="334" cy="224" rx="11" ry="18"/>
+<path d="M246 244C253 279 292 279 299 244" stroke="#17234a" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+<use href="#star" transform="translate(471 112) rotate(14)"/>
+<use href="#star" transform="translate(162 411) scale(.8) rotate(-16)"/>
+<path fill="white" d="M439 500a61 61 0 0 1 83-59 87 87 0 0 1 93-63v122Z"/>
+</svg>

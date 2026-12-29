@@ -1,0 +1,29 @@
+@import "tailwindcss" source("./");
+
+@theme {
+  --color-ink: #17234a;
+  --color-brand: #405eed;
+  --font-sans: "DM Sans Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+@layer components {
+  .button {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full bg-ink px-6 py-4 font-bold text-white transition-colors hover:bg-[#3047bf];
+  }
+  .panel {
+    @apply relative overflow-hidden rounded-3xl bg-linear-120 from-[#d3f1ff] to-[#94d7ff] md:rounded-[34px];
+  }
+  .intro {
+    @apply my-6 max-w-[550px] text-[clamp(17px,1.45vw,21px)] leading-relaxed text-[#354363];
+  }
+  .headline {
+    @apply text-[clamp(31px,9.5vw,61px)] leading-[1.03] font-extrabold tracking-[-.065em] md:text-[clamp(40px,5.65vw,81px)];
+  }
+  :lang(ko).headline {
+    @apply text-[9vw] leading-tight tracking-tight md:text-[min(5vw,72px)];
+  }
+  .accent::after {
+    content: "";
+    @apply absolute -bottom-[.11em] left-[2%] -z-10 h-[.22em] w-[93%] -rotate-2 rounded-[50%] border-t-[.09em] border-[#ffcd32];
+  }
+}
